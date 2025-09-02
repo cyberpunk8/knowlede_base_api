@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart
+torch
+transformers
+accelerate
+sentencepiece
+Pillow
+langchain
+sentence-transformers
+chromadb
+pypdf
+selenium
+beautifulsoup4
+timm
+einops
