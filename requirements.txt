@@ -14,3 +14,4 @@ selenium
 beautifulsoup4
 timm
 einops
+langchain-zunno
